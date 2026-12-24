@@ -40,12 +40,12 @@ export default createContentLoader('guides/**/index.md', {
   }
 })
 
-// /guides/pokemon/firered-leafgreen/ -> pokemon
+// /guides/zelda/ocarina-of-time/ -> zelda
 function urlToSeries(url: string): string {
   return url.replace(/^\/guides\//, '').replace(/\/.*$/, '')
 }
 
-// /guides/pokemon/firered-leafgreen/ -> Firered Leafgreen
+// /guides/zelda/ocarina-of-time/ -> Ocarina Of Time
 function urlToTitle(url: string): string {
   const slug = url.replace(/^\/guides\//, '').replace(/\/$/, '').split('/').pop() || ''
   return slug
@@ -57,6 +57,6 @@ function urlToTitle(url: string): string {
 function toLabel(series: string): string {
   return series
     .split('-')
-    .map((w) => (w.toLowerCase() === 'pokemon' ? 'Pokémon' : w.charAt(0).toUpperCase() + w.slice(1)))
+    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ')
 }
