@@ -1,3 +1,5 @@
+> House rules, file template, and project layout contract: [ORGANIZATION.md](/Users/tomslanda/Projects/ORGANIZATION.md)
+
 # game-guide — VitePress documentation site for converted game guides
 
 Static VitePress site hosting game guides (Markdown converted from old Word
