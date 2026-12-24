@@ -16,12 +16,6 @@ export default defineConfig({
       { text: 'Guides', link: '/guides/' }
     ],
     sidebar: {
-      '/guides/pokemon/firered-leafgreen/': [
-        { text: 'Pokémon FireRed / LeafGreen', link: '/guides/pokemon/firered-leafgreen/' }
-      ],
-      '/guides/pokemon/emerald/': [
-        { text: 'Pokémon Emerald', link: '/guides/pokemon/emerald/' }
-      ],
       '/guides/zelda/ocarina-of-time/': [
         { text: 'Ocarina of Time', link: '/guides/zelda/ocarina-of-time/' }
       ]

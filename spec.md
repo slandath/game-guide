@@ -33,8 +33,8 @@ project-root/
 │   ├── index.md                          ← homepage, layout:home + data-loader list
 │   ├── index.data.ts                     ← VitePress data loader (createContentLoader) for guide discovery
 │   ├── guides/
-│   │   └── pokemon/                       ← one folder per game series, lowercase-hyphenated
-│   │       └── firered-leafgreen/
+│   │   └── zelda/                         ← one folder per game series, lowercase-hyphenated
+│   │       └── ocarina-of-time/
 │   │           └── index.md               ← converted guide content
 │   └── public/
 │       └── (images, per `<series>/<slug>` subfolder)
@@ -49,12 +49,11 @@ Rules for future guides:
 
 ---
 
-## Initial Content
+## Content scope
 
-Place the provided converted Markdown file at:
-`docs/guides/pokemon/firered-leafgreen/index.md` (do not alter). If not
-provided at scaffold time, use a placeholder heading + "Content coming
-soon."
+This site hosts guides for non-Pokémon games (owner decision 2026-12-24).
+Pokémon guides live in poke-go; the FireRed/LeafGreen guide that started
+this site moved there. Don't add Pokémon guides here.
 
 ---
 

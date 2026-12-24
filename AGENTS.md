@@ -16,6 +16,7 @@ services), print-friendly. Package manager is pnpm (lockfile).
 
 ## Conventions
 
+- This site hosts guides for non-Pokémon games only. Pokémon guides belong in poke-go (owner decision 2026-12-24)
 - Guides are plain Markdown; new guides must stay searchable and print-friendly per `spec.md`
 - `docs/` is the published source — don't leave drafts in it; stage them under `game guides/` first
 
